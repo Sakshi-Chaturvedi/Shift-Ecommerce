@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    /* Prevent font scaling in landscape on iOS */
+    -webkit-text-size-adjust: 100%;
+  }
+  
+  body {
+    @apply bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container;
+    margin: 0;
+    /* Remove default tap highlight on iOS */
+    -webkit-tap-highlight-color: transparent;
+    /* Reset for overflow scrolling on older iOS */
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@layer utilities {
+  .editorial-multiply {
+    mix-blend-mode: multiply;
+  }
+  
+  .glassmorphism {
+    @apply bg-surface/80 backdrop-blur-[24px];
+    /* Safari fallback prefix */
+    -webkit-backdrop-filter: blur(24px);
+  }
+
+  /* Support for modern dynamic viewport heights */
+  .h-dvh { height: 100dvh; }
+  .min-h-dvh { min-height: 100dvh; }
+  .max-h-dvh { max-height: 100dvh; }
+}
+
+/* Material Icons setup from design */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  vertical-align: middle;
+}

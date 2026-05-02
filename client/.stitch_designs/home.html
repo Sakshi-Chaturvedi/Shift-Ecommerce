@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CURATOR | The Digital Atelier</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#403f3f",
+                    "secondary-fixed": "#f2e0cb",
+                    "on-surface-variant": "#5c605d",
+                    "secondary-container": "#f2e0cb",
+                    "on-surface": "#2f3331",
+                    "on-primary": "#faf7f6",
+                    "on-secondary-fixed-variant": "#66594a",
+                    "inverse-surface": "#0d0e0e",
+                    "outline-variant": "#afb3b0",
+                    "on-tertiary-fixed-variant": "#666666",
+                    "primary-fixed": "#e5e2e1",
+                    "on-tertiary-container": "#5c5c5b",
+                    "secondary-dim": "#5e5142",
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "on-background": "#2f3331",
+                    "surface-bright": "#faf9f7",
+                    "on-secondary": "#fff7f3",
+                    "primary-container": "#e5e2e1",
+                    "outline": "#777c79",
+                    "background": "#faf9f7",
+                    "inverse-primary": "#ffffff",
+                    "tertiary-fixed": "#f5f3f3",
+                    "tertiary-container": "#f5f3f3",
+                    "surface-container-highest": "#e0e3e0",
+                    "error": "#9f403d",
+                    "on-tertiary-fixed": "#494949",
+                    "tertiary": "#5f5f5f",
+                    "secondary-fixed-dim": "#e4d2be",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#5c5040",
+                    "secondary": "#6a5d4d",
+                    "error-dim": "#4e0309",
+                    "surface-container-low": "#f3f4f1",
+                    "primary-dim": "#535252",
+                    "surface": "#faf9f7",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "primary": "#5f5e5e",
+                    "on-secondary-fixed": "#493d2f",
+                    "on-tertiary": "#fbf8f8",
+                    "on-error": "#fff7f6",
+                    "tertiary-dim": "#535353",
+                    "surface-container-high": "#e6e9e6",
+                    "on-error-container": "#752121",
+                    "surface-container": "#edeeeb",
+                    "tertiary-fixed-dim": "#e7e5e4",
+                    "inverse-on-surface": "#9d9d9b",
+                    "error-container": "#fe8983",
+                    "on-primary-container": "#525151",
+                    "surface-variant": "#e0e3e0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": [
+                            "Noto Serif"
+                    ],
+                    "body": [
+                            "Manrope"
+                    ],
+                    "label": [
+                            "Manrope"
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .editorial-multiply {
+            mix-blend-mode: multiply;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-8 py-6 bg-[#faf9f7] dark:bg-stone-950 opacity-80 backdrop-blur-md z-50 no-border bg-[#f3f4f1] dark:bg-stone-900 flat no shadows">
+<div class="flex items-center gap-12">
+<span class="text-2xl font-bold tracking-widest text-stone-900 dark:text-white font-['Noto_Serif']">CURATOR</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-['Noto_Serif'] tracking-tight text-stone-500 dark:text-stone-400 hover:text-stone-800 hover:tracking-widest transition-all duration-300 scale-100 active:scale-95" href="#">Shop</a>
+<a class="font-['Noto_Serif'] tracking-tight text-stone-500 dark:text-stone-400 hover:text-stone-800 hover:tracking-widest transition-all duration-300 scale-100 active:scale-95" href="#">Collections</a>
+<a class="font-['Noto_Serif'] tracking-tight text-stone-500 dark:text-stone-400 hover:text-stone-800 hover:tracking-widest transition-all duration-300 scale-100 active:scale-95" href="#">Editorial</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center gap-4 text-stone-500 dark:text-stone-400 font-['Manrope'] text-xs tracking-widest uppercase">
+<a class="hover:text-stone-900 transition-colors" href="#">Login</a>
+<span class="opacity-30">/</span>
+<a class="hover:text-stone-900 transition-colors" href="#">Register</a>
+</div>
+<div class="flex items-center gap-4 text-stone-800 dark:text-stone-200">
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform">favorite</span>
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform">shopping_bag</span>
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform">person</span>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="High-end editorial fashion" class="w-full h-full object-cover grayscale-[20%] brightness-90" data-alt="Editorial fashion photography of a model in minimalist charcoal tailoring posing in an architectural concrete space with dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj7AjwFzXX1xAGuaxLjrFoQnD_QsrxlILGei-xTVz3dmfjmugT3JX-qi-m7iCwUP-yvGr-FSf1sfwe2ENA2wp6mV5w98SMAcyHF2WPIb844aK5BYGWJhtu16d8ifPaCD2A94RhmNpxIg7ByyXUsHFyKKP-7jVGLJPY9eQZU46ASF4XXHh9Q1BHHj1ma_W-iGw9ondkTXUxLeCslPVPmVV5iXPSXPCbFHfbGppUBJJqsxTPYzCWC0XJnzIGYsFZqKt0DTXfedS8k5w"/>
+</div>
+<div class="relative z-10 px-8 md:px-24 w-full">
+<div class="max-w-2xl">
+<p class="font-label text-xs tracking-[0.4em] uppercase text-white/70 mb-6">Autumn Winter 2024</p>
+<h1 class="font-headline text-white text-6xl md:text-8xl leading-[1.1] mb-8 tracking-tighter">
+                    The Silent <br/>
+<span class="italic font-normal">Symmetry</span>
+</h1>
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<button class="bg-primary hover:bg-primary-dim text-white font-label px-12 py-5 text-sm uppercase tracking-[0.2em] transition-all duration-300 hover:tracking-[0.3em]">
+                        Shop Collection
+                    </button>
+<div class="hidden md:block w-px h-16 bg-white/30 self-center"></div>
+<p class="text-white/80 font-body text-sm max-w-xs leading-relaxed">
+                        A study in architectural silhouettes and noble materials. Curated for the modern minimalists who value form over flash.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- New Arrivals - Horizontal Bento -->
+<section class="py-32 px-8 md:px-24 bg-surface">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="font-label text-xs tracking-[0.2em] uppercase text-outline mb-2 block">Our Latest Pieces</span>
+<h2 class="font-headline text-4xl text-on-surface">New Arrivals</h2>
+</div>
+<a class="font-label text-xs tracking-widest uppercase border-b border-on-surface/20 pb-1 hover:border-on-surface transition-all" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Product 1 -->
+<div class="group cursor-pointer">
+<div class="bg-surface-container-lowest mb-6 overflow-hidden">
+<img alt="Product" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up shot of a high-quality wool overcoat in muted taupe hanging against a minimalist cream background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD40AxEKa0eNMzOBkSjaYmOpgjAQvCMWJ1cUpmHzxjnmWVhcYVLPIE5OYGgpRqsiEjytM0h76sHEkBIr-pwCNpspBIGaUGAh_eQHmyX4pYlkVrhBKB3gOWlAZfSq5rR0IrwOJVHPTJ9RlXRubrWzSM_fpjp9IvmTZbXNGM3zHqhOG6BpmfkD_0oQzG6VulfRdFgGoHtLU7t5w0pqvBrpY0Ksb5kguMwCJl4K4EaYb3OXopCztVmjQfuwya5CCgb9haht6P380u1luw"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-body text-lg text-on-surface mb-1 group-hover:text-secondary transition-colors">Atelier Wool Coat</h3>
+<p class="font-label text-[10px] tracking-widest uppercase text-outline">Outerwear</p>
+</div>
+<span class="font-body text-on-surface">$480</span>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group cursor-pointer">
+<div class="bg-surface-container-lowest mb-6 overflow-hidden">
+<img alt="Product" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Luxury denim jacket detail showing precise stitching and silver hardware against a neutral studio backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY672hHOvGqJmze28aCbbZwbCreB_km-ODnsmQpyVGXgl-bsiwC8mkdvl-5gaZcaCP9357n8hv2Viw4BmzVSV1TDpmcXDH4bqHB3xR-5BLFKEhdkQHFACXHaOoaVKHkUTdfwawWmqx1AYMo0oZqFtJiHcUwUJWuKbK2RbTwWZdk_kk6jMnobl4M8n2vGNQAOJmLy_3EIpNkLW06-1mZqVAFzleU9xMPPY6VFi0_aCrZO9H6-l2O3NRrA9qE6bmcSZuR2iwd4F4VLA"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-body text-lg text-on-surface mb-1 group-hover:text-secondary transition-colors">Raw Selvedge Denim</h3>
+<p class="font-label text-[10px] tracking-widest uppercase text-outline">Trousers</p>
+</div>
+<span class="font-body text-on-surface">$220</span>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group cursor-pointer">
+<div class="bg-surface-container-lowest mb-6 overflow-hidden">
+<img alt="Product" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Oversized white silk blouse draped elegantly over a chair in a sunlit modern apartment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMTIxi4VVwK-Zxh49Df4ENu19I6BibyiITxQ8Zu2WuvD5BuJSMXSBP8eguu-9c_RDltSACG5N0t6-LKYAWDqPRX1pwmLFhoWdfm8p2skMLgHSbx1gY7kr7KgK2r4-H3OAh1vBnWRNNUM1cqeMJr1qoQuHsFg8I2Irgc9Fc5BuLLzbglzcMwjdg7c1P9uDjPY4UwxLWkpJUgttr_sLGWesa7XWuGMf1zTvCMCatfWs5mx3mGXYvgr7acpIJntLeFZz9-_RNnWqle4s"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-body text-lg text-on-surface mb-1 group-hover:text-secondary transition-colors">Silk Wrap Shirt</h3>
+<p class="font-label text-[10px] tracking-widest uppercase text-outline">Tops</p>
+</div>
+<span class="font-body text-on-surface">$185</span>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group cursor-pointer">
+<div class="bg-surface-container-lowest mb-6 overflow-hidden">
+<img alt="Product" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist black leather tote bag with fine grain texture on a stone pedestal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-TZSxS2uFic-W7I0esBFtAU9rxjDyCxK-C27ojXgEi4UKd3Y5vgLrr4WgSmcEp8Z4ST2ahr0XVfaoEQpyeaHJVGGVAixN3UaEJAWN7Bbd1V5v0Y-Z8qcwPwcg7e85l-bUrDQ_XquDGYFpHR4TlfiaFR7X5WNcDrWc8XyQ6CPTNH5y0q3eWTCrOif3uSqceOjRNUVUaJTPDXMiPTkqU60p6bgs5EDv3daJgDVURleDFRzDFArkGyuO_Lk9fFi4yOjD0gBOvZAZxOY"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-body text-lg text-on-surface mb-1 group-hover:text-secondary transition-colors">Standard Tote No. 2</h3>
+<p class="font-label text-[10px] tracking-widest uppercase text-outline">Accessories</p>
+</div>
+<span class="font-body text-on-surface">$340</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Promotional Banner - Cashback -->
+<section class="py-12 bg-surface-container-low px-8 md:px-24">
+<div class="bg-primary text-on-primary p-12 md:p-20 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="absolute right-0 top-0 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[30rem]">workspace_premium</span>
+</div>
+<div class="z-10 text-center md:text-left">
+<span class="font-label text-[10px] tracking-[0.5em] uppercase opacity-70 mb-4 block">Exclusive Membership</span>
+<h2 class="font-headline text-4xl md:text-5xl mb-6">Review &amp; <br/> Earn Atelier Credits</h2>
+<p class="font-body text-on-primary/80 max-w-md leading-relaxed">
+                    Share your experience with our pieces. Every verified review grants you 10% cashback in store credits towards your next curated purchase.
+                </p>
+</div>
+<div class="z-10 flex flex-col items-center gap-4">
+<button class="bg-white text-primary font-label px-10 py-4 text-xs uppercase tracking-[0.2em] hover:bg-surface-bright transition-colors">
+                    Join the Program
+                </button>
+<p class="font-label text-[9px] tracking-widest uppercase opacity-60">*Terms &amp; conditions apply</p>
+</div>
+</div>
+</section>
+<!-- Trending Collections - Editorial Layout -->
+<section class="py-32 bg-surface">
+<div class="px-8 md:px-24 mb-20 text-center">
+<h2 class="font-headline text-5xl mb-4">Curated Edits</h2>
+<p class="font-body text-outline max-w-lg mx-auto">Selected themes exploring the intersection of heritage craftsmanship and avant-garde design.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-0">
+<!-- Collection 1 -->
+<div class="relative group w-full md:w-1/2 h-[700px] overflow-hidden">
+<img alt="Monolith Collection" class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-110" data-alt="Atmospheric studio shot of monochromatic gray clothing pieces organized by texture in a high-end boutique setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYDz8RQIYyA54zEGZPBfocLXXHZKyEqsehgqi7_JsCe8CHbM8oB_9s-JTpM3RT1nvU_CLRaDoR9dthWjYfcgLarJ7zQfbkYRUy2L_uQRlU2BGF9B73383eUPI1k2xcUziugIljVygr85j8_I3__A9jC0wx8TRSb6q5hMdzo0q9gNYqQVFQao2pJqaMlndn0m8k_vzgdAcHu69Yb-8pihafCrO5KJF02lmjB7qA6bPpFwVyAeHrBsZWxZcnrJQYltR0A9FkblMcHfM"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute inset-0 flex flex-col justify-center items-center text-white">
+<span class="font-label text-xs tracking-[0.5em] uppercase mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Vol. 01</span>
+<h3 class="font-headline text-6xl editorial-multiply mix-blend-overlay">MONOLITH</h3>
+<div class="mt-8 opacity-0 group-hover:opacity-100 transition-all duration-700 translate-y-4 group-hover:translate-y-0">
+<a class="font-label text-[10px] tracking-[0.3em] uppercase border-b border-white pb-1" href="#">Explore Edit</a>
+</div>
+</div>
+</div>
+<!-- Collection 2 -->
+<div class="relative group w-full md:w-1/2 h-[700px] overflow-hidden">
+<img alt="Earthbound Collection" class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-110" data-alt="Soft focused image of organic cotton and linen fabrics in earthy tones like sand, clay, and moss green" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj4UkBNy2aK2u_mjVtPzG6oGJbDKo3n-VR5sSUx7IQ3kC8A5eLvfa1jy0tzBtsW3PsIWAZ-N--stNl-Z9HJxOsNWa84rYq6qXKi25JC46Aae0wGH3Xt4e-9C8Penab-nnZ49oA7HKwAR-Z4IRM1Jgtyy3MwySsVPN2WBldmdbeSR_QFQhZI-eRDMi3OSDBsNlI1JDW2L4ruHnB5TmyFCmlvbzubb_ksMtIwyfmOTCu8ztHoR6SIBqobfqQ75IfES0skrzEEYrQtY4"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute inset-0 flex flex-col justify-center items-center text-white">
+<span class="font-label text-xs tracking-[0.5em] uppercase mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Vol. 02</span>
+<h3 class="font-headline text-6xl editorial-multiply mix-blend-overlay">EARTHBOUND</h3>
+<div class="mt-8 opacity-0 group-hover:opacity-100 transition-all duration-700 translate-y-4 group-hover:translate-y-0">
+<a class="font-label text-[10px] tracking-[0.3em] uppercase border-b border-white pb-1" href="#">Explore Edit</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter -->
+<section class="py-32 px-8 bg-surface-container-low border-t border-outline-variant/10">
+<div class="max-w-3xl mx-auto text-center">
+<h2 class="font-headline text-3xl mb-6">The Curator's Letter</h2>
+<p class="font-body text-on-surface-variant mb-12 leading-relaxed">
+                Receive weekly dispatches on new arrivals, editorial stories, and private archive sales. We promise exclusivity and restraint.
+            </p>
+<form class="flex flex-col md:flex-row gap-0 max-w-lg mx-auto border-b border-on-surface/20 focus-within:border-on-surface transition-colors pb-2">
+<input class="bg-transparent border-none focus:ring-0 w-full font-body text-sm py-4 text-center md:text-left placeholder:text-outline/50 uppercase tracking-widest" placeholder="Email Address" type="email"/>
+<button class="font-label text-[10px] uppercase tracking-[0.3em] px-8 py-4 hover:text-secondary transition-colors whitespace-nowrap" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full flex flex-col items-center gap-8 px-4 full-width py-12 bg-[#faf9f7] dark:bg-stone-950 border-t border-stone-200/20 dark:border-stone-800/20 flat no shadows">
+<div class="flex flex-col items-center gap-6">
+<span class="font-['Noto_Serif'] italic text-xl text-stone-600 dark:text-stone-400">CURATOR</span>
+<div class="flex flex-wrap justify-center gap-8 md:gap-16">
+<a class="font-['Manrope'] text-[10px] tracking-[0.2em] uppercase text-stone-400 dark:text-stone-500 hover:text-stone-900 dark:hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-['Manrope'] text-[10px] tracking-[0.2em] uppercase text-stone-400 dark:text-stone-500 hover:text-stone-900 dark:hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="font-['Manrope'] text-[10px] tracking-[0.2em] uppercase text-stone-400 dark:text-stone-500 hover:text-stone-900 dark:hover:text-white transition-colors" href="#">Shipping &amp; Returns</a>
+<a class="font-['Manrope'] text-[10px] tracking-[0.2em] uppercase text-stone-400 dark:text-stone-500 hover:text-stone-900 dark:hover:text-white transition-colors" href="#">Contact</a>
+</div>
+</div>
+<div class="mt-8 text-center">
+<p class="font-['Manrope'] text-[10px] tracking-[0.2em] uppercase text-stone-600 dark:text-stone-400">© 2024 CURATOR ATELIER. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+</body></html>
